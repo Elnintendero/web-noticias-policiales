@@ -1,0 +1,9 @@
+# Ignorar carpetas de configuración de VS Code
+.vscode/
+
+# Ignorar archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Si en el futuro usas Node.js
+node_modules/
