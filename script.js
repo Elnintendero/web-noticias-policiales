@@ -1,140 +1,140 @@
-// Sample news data for Chile
+// Noticias reales de Chile - Mayo 2026
 const chileNewsData = [
     {
         id: 1,
-        title: "Robo con violencia en centro de Santiago deja 3 heridos",
-        description: "Un grupo de asaltantes armados perpetró un robo en una joyería del centro de Santiago, hiriendo a tres personas. Carabineros ya tiene identificados a varios sospechosos.",
+        title: "Megaoperativo de fiscalización despliega más de 5.500 funcionarios de Carabineros y PDI en todo Chile",
+        description: "El ministro de Seguridad, Martín Arrau, encabezó un operativo conjunto entre Carabineros y la PDI con 5.546 funcionarios en las 16 regiones del país, enfocado en controles preventivos de identidad, fiscalización migratoria y detección de personas con órdenes de aprehensión vigentes.",
         category: "robbery",
         location: "Santiago",
         region: "metropolitana",
-        time: "2 horas atrás",
-        icon: "fas fa-handcuffs",
-        image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=250&fit=crop"
+        time: "30 mayo 2026",
+        icon: "fas fa-shield-alt",
+        image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=400&fit=crop"
     },
     {
         id: 2,
-        title: "Capturan banda de narcotraficantes en Valparaíso",
-        description: "Operación conjunta entre PDI y Carabineros desmantella organización que traficaba drogas desde el puerto hacia el interior del país. Se incautaron más de 500 kg de estupefacientes.",
-        category: "narcotics",
-        location: "Valparaíso",
-        region: "valparaiso",
-        time: "4 horas atrás",
-        icon: "fas fa-pills",
-        image: "https://images.unsplash.com/photo-1583302901545-9838371ce11b?w=400&h=250&fit=crop"
+        title: "Carabineros abate a conductor de taxi que evadió fiscalización e intentó atropellar a policía en Recoleta",
+        description: "Un conductor de taxi fue abatido tras evadir un control policial en Recoleta e intentar atropellar a un carabinero. El sujeto impactó al menos seis vehículos durante la persecución. La víctima tenía antecedentes policiales y una orden de detención vigente.",
+        category: "violence",
+        location: "Recoleta, Santiago",
+        region: "metropolitana",
+        time: "28 mayo 2026",
+        icon: "fas fa-car-crash",
+        image: "https://images.unsplash.com/photo-1453873531674-2151bcd01707?w=600&h=400&fit=crop"
     },
     {
         id: 3,
-        title: "Operación policial en Concepción desmantella red de falsificación",
-        description: "La PDI de Concepción detectó una fábrica clandestina que falsificaba documentos y dinero falso. Se detuvo a 8 personas y se recuperaron más de 10 millones en billetes falsos.",
-        category: "fraud",
-        location: "Concepción",
-        region: "concepcion",
-        time: "6 horas atrás",
-        icon: "fas fa-fake-id",
-        image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=250&fit=crop"
+        title: "Así cayó el 'Chicorte', narcotraficante chileno de cocaína y fentanilo delatado por su pareja",
+        description: "La PDI logró capturar al narcotraficante conocido como 'Chicorte', dedicado al tráfico de cocaína y fentanilo en la Región Metropolitana. Fue delatado por su propia pareja, quien entregó información clave a las autoridades para su detención.",
+        category: "narcotics",
+        location: "Región Metropolitana",
+        region: "metropolitana",
+        time: "28 mayo 2026",
+        icon: "fas fa-pills",
+        image: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&h=400&fit=crop"
     },
     {
         id: 4,
-        title: "Violento enfrentamiento en La Florida termina con 2 arrestos",
-        description: "Carabineros intervino en una reyerta callejera que involucró a más de 20 personas. Dos individuos fueron arrestados por portar armas blancas y resistencia a la autoridad.",
-        category: "violence",
-        location: "La Florida",
-        region: "metropolitana",
-        time: "8 horas atrás",
-        icon: "fas fa-fist-raised",
-        image: "https://images.unsplash.com/photo-1593696140826-c58b021acf8b?w=400&h=250&fit=crop"
+        title: "Desarticulan organización de tráfico de drogas aéreas entre Santiago y Punta Arenas",
+        description: "Una operación conjunta entre la Fiscalía de Magallanes, OS7 de Carabineros y la Armada desmanteló una red que usaba mujeres jóvenes como transportistas en vuelos comerciales. Se incautaron 399 cartuchos de hachís y ketamina valorados en $15 millones.",
+        category: "narcotics",
+        location: "Punta Arenas",
+        region: "concepcion",
+        time: "25 mayo 2026",
+        icon: "fas fa-plane",
+        image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=400&fit=crop"
     },
     {
         id: 5,
-        title: "Accidente múltiple en Ruta 5 causa congestión masiva",
-        description: "Un choque en cadena involucrando a 6 vehículos bloqueó la carretera Panamericana durante varias horas. No hubo víctimas fatales pero varios heridos fueron trasladados a hospitales.",
-        category: "traffic",
-        location: "Ruta 5",
+        title: "Detienen a barristas de la U. de Chile con armas y municiones en plaza de Maipú",
+        description: "Carabineros detuvo a un grupo de barristas de la Universidad de Chile que portaban armas de fuego y municiones en una plaza de la comuna de Maipú. Los sujetos fueron sorprendidos durante un control preventivo de identidad.",
+        category: "violence",
+        location: "Maipú, Santiago",
         region: "metropolitana",
-        time: "10 horas atrás",
-        icon: "fas fa-car-crash",
-        image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=400&h=250&fit=crop"
+        time: "27 mayo 2026",
+        icon: "fas fa-fist-raised",
+        image: "https://images.unsplash.com/photo-1756024902257-56d6c4f55129?w=600&h=400&fit=crop"
     },
     {
         id: 6,
-        title: "Banda de 'lanzas' es capturada en Viña del Mar",
-        description: "PDI detuvo a una organización dedicada a robos en viviendas y vehículos en la zona costera. Se recuperaron objetos valuables por más de 50 millones de pesos.",
-        category: "robbery",
-        location: "Viña del Mar",
-        region: "valparaiso",
-        time: "12 horas atrás",
-        icon: "fas fa-house-user",
-        image: "https://images.unsplash.com/photo-1583512605856-55a44a59e39f?w=400&h=250&fit=crop"
+        title: "Caen 4 extranjeros con $2 mil millones en droga proveniente de Bolivia hacia el sector oriente de Santiago",
+        description: "La PDI desbarató una ruta internacional de narcotráfico que operaba desde Bolivia hacia el barrio alto de Santiago. Cuatro ciudadanos extranjeros fueron detenidos y se incautó droga avaluada en más de $2.000 millones de pesos.",
+        category: "narcotics",
+        location: "Santiago Oriente",
+        region: "metropolitana",
+        time: "26 mayo 2026",
+        icon: "fas fa-border-all",
+        image: "https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=600&h=400&fit=crop"
     }
 ];
 
-// Sample news data for World
+// Noticias reales del Mundo - Mayo 2026
 const worldNewsData = [
     {
         id: 7,
-        title: "FBI desmantela red de ciberdelitos en Nueva York",
-        description: "Operación internacional contra hackers que robaban información bancaria de miles de clientes. Se realizaron arrestos en 5 países diferentes.",
-        category: "fraud",
-        location: "Nueva York, EE.UU.",
+        title: "Guatemala desmantela el narcolaboratorio más grande de la década en frontera con México",
+        description: "El Ejército guatemalteco y la PNC hallaron un complejo de varios inmuebles conectados para producción de drogas a 25 km de México. Se incautaron 15 fusiles de asalto, 22 vehículos, US$136.000 en efectivo y se detuvo a 8 personas, incluyendo 2 mexicanos.",
+        category: "narcotics",
+        location: "Zanjón San Lorenzo, Guatemala",
         region: "america",
-        time: "3 horas atrás",
-        icon: "fas fa-laptop-code",
-        image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=250&fit=crop"
+        time: "28 mayo 2026",
+        icon: "fas fa-warehouse",
+        image: "https://images.unsplash.com/photo-1734574218834-fa4eba094ca4?w=600&h=400&fit=crop"
     },
     {
         id: 8,
-        title: "Operación antidrogas en Colombia incauta 2 toneladas de cocaína",
-        description: "Las autoridades colombianas realizaron el mayor decomiso de drogas del año en un operativo en el puerto de Buenaventura. La droga estaba destinada a Europa.",
-        category: "narcotics",
-        location: "Buenaventura, Colombia",
+        title: "Cerca de 50 muertos por enfrentamientos entre disidencias de las FARC en Guaviare, Colombia",
+        description: "Combates entre las disidencias de Calarcá Córdoba e Iván Mordisco dejaron cerca de 50 muertos en Barranco Colorado, Guaviare. Las autoridades no han podido acceder a la zona por las dificultades del terreno amazónico.",
+        category: "violence",
+        location: "San José del Guaviare, Colombia",
         region: "america",
-        time: "5 horas atrás",
-        icon: "fas fa-cannabis",
-        image: "https://images.unsplash.com/photo-1583302901545-9838371ce11b?w=400&h=250&fit=crop"
+        time: "28 mayo 2026",
+        icon: "fas fa-skull-crossbones",
+        image: "https://images.unsplash.com/photo-1763933356178-456865593bff?w=600&h=400&fit=crop"
     },
     {
         id: 9,
-        title: "Policía europea arresta a 15 miembros de mafia italiana",
-        description: "Operación coordinada entre Italia, Alemania y España contra la 'Ndrangheta. Los arrestados están acusados de extorsión, lavado de dinero y asesinato.",
+        title: "El Tren de Aragua lucha por implantarse en España: 'Son un comando de asalto perfectamente establecido'",
+        description: "La organización criminal venezolana Tren de Aragua, surgida en una cárcel, extiende sus operaciones a España. Las autoridades advierten sobre su estructura militar y capacidad de infiltración en el crimen organizado europeo.",
         category: "violence",
-        location: "Roma, Italia",
+        location: "Madrid, España",
         region: "europa",
-        time: "7 horas atrás",
+        time: "27 mayo 2026",
         icon: "fas fa-user-secret",
-        image: "https://images.unsplash.com/photo-1593696140826-c58b021acf8b?w=400&h=250&fit=crop"
+        image: "https://images.unsplash.com/photo-1453873531674-2151bcd01707?w=600&h=400&fit=crop"
     },
     {
         id: 10,
-        title: "Red de tráfico humano desmantelada en Tailandia",
-        description: "Las autoridades tailandesas rescataron a más de 100 víctimas de trata de personas procedentes de varios países asiáticos. Se detuvo a 12 traficantes.",
-        category: "violence",
-        location: "Bangkok, Tailandia",
-        region: "asia",
-        time: "9 horas atrás",
-        icon: "fas fa-users-slash",
-        image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=250&fit=crop"
+        title: "Macrooperación contra el yihadismo en España se salda con al menos 10 detenidos",
+        description: "La Policía española detuvo a 10 personas en Alicante, Málaga, Barcelona, Murcia y Madrid, acusados de intentar enviar armas a zonas de conflicto. España se mantiene en nivel 4 de 5 de alerta antiterrorista.",
+        category: "fraud",
+        location: "Varias ciudades, España",
+        region: "europa",
+        time: "28 mayo 2026",
+        icon: "fas fa-gavel",
+        image: "https://images.unsplash.com/photo-1757340347158-6ab4f30b25e9?w=600&h=400&fit=crop"
     },
     {
         id: 11,
-        title: "Robo a museo en París: obras de arte valuadas en millones",
-        description: "Ladrones profesionales se llevaron tres pinturas impresionistas del Museo d'Orsay. La policía francesa ha lanzado una alerta internacional.",
-        category: "robbery",
-        location: "París, Francia",
+        title: "Cae red internacional que vendía software para cometer estafas bancarias",
+        description: "Una operación policial internacional desmanteló una organización que desarrollaba y comercializaba programas informáticos diseñados para clonar datos bancarios y realizar fraudes financieros a gran escala en múltiples países.",
+        category: "fraud",
+        location: "Europa",
         region: "europa",
-        time: "11 horas atrás",
-        icon: "fas fa-palette",
-        image: "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=400&h=250&fit=crop"
+        time: "26 mayo 2026",
+        icon: "fas fa-laptop-code",
+        image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&h=400&fit=crop"
     },
     {
         id: 12,
-        title: "Operación contra corrupción en México detiene a gobernador",
-        description: "El gobernador de un estado mexicano fue arrestado por recibir sobornos de cárteles de la droga a cambio de protección policial.",
+        title: "Europa multa a Temu con 200 millones de euros por ofrecer productos ilegales",
+        description: "La Unión Europea impuso una multa de 200 millones de euros a la plataforma de comercio electrónico Temu por permitir la venta de productos ilegales y no cumplir con las normativas de protección al consumidor del bloque.",
         category: "fraud",
-        location: "Ciudad de México, México",
-        region: "america",
-        time: "13 horas atrás",
-        icon: "fas fa-hand-holding-usd",
-        image: "https://images.unsplash.com/photo-1583512605856-55a44a59e39f?w=400&h=250&fit=crop"
+        location: "Bruselas, Bélgica",
+        region: "europa",
+        time: "29 mayo 2026",
+        icon: "fas fa-balance-scale",
+        image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&h=400&fit=crop"
     }
 ];
 
