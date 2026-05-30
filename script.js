@@ -1,140 +1,140 @@
-// Sample news data for Chile
+// Noticias reales de Chile - Mayo 2026
 const chileNewsData = [
     {
         id: 1,
-        title: "Robo con violencia en centro de Santiago deja 3 heridos",
-        description: "Un grupo de asaltantes armados perpetró un robo en una joyería del centro de Santiago, hiriendo a tres personas. Carabineros ya tiene identificados a varios sospechosos.",
-        category: "robbery",
+        title: "Megaoperativo: Arrau despliega más de 5.500 funcionarios de Carabineros y PDI en todo Chile",
+        description: "El ministro de Seguridad Martín Arrau encabezó un megaoperativo de fiscalización conjunto entre Carabineros y la PDI con 5.546 funcionarios en las 16 regiones, con controles de identidad, migratorios y fiscalización vehicular en zonas de alto índice delictual.",
+        category: "violence",
         location: "Santiago",
         region: "metropolitana",
-        time: "2 horas atrás",
-        icon: "fas fa-handcuffs",
-        image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=250&fit=crop"
+        time: "30 mayo 2026",
+        icon: "fas fa-shield-alt",
+        image: "https://images.unsplash.com/photo-1617141636403-f511e2d5dc17?w=400&h=250&fit=crop"
     },
     {
         id: 2,
-        title: "Capturan banda de narcotraficantes en Valparaíso",
-        description: "Operación conjunta entre PDI y Carabineros desmantella organización que traficaba drogas desde el puerto hacia el interior del país. Se incautaron más de 500 kg de estupefacientes.",
-        category: "narcotics",
-        location: "Valparaíso",
-        region: "valparaiso",
-        time: "4 horas atrás",
-        icon: "fas fa-pills",
-        image: "https://images.unsplash.com/photo-1583302901545-9838371ce11b?w=400&h=250&fit=crop"
+        title: "Carabineros abate a conductor de taxi que evadió fiscalización en Recoleta",
+        description: "Un conductor de taxi fue abatido por Carabineros tras evadir un control policial, embestir seis vehículos y luego intentar atropellar a un funcionario. La víctima tenía antecedentes policiales y una orden de detención vigente.",
+        category: "violence",
+        location: "Recoleta, Santiago",
+        region: "metropolitana",
+        time: "28 mayo 2026",
+        icon: "fas fa-car-crash",
+        image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=400&h=250&fit=crop"
     },
     {
         id: 3,
-        title: "Operación policial en Concepción desmantella red de falsificación",
-        description: "La PDI de Concepción detectó una fábrica clandestina que falsificaba documentos y dinero falso. Se detuvo a 8 personas y se recuperaron más de 10 millones en billetes falsos.",
-        category: "fraud",
-        location: "Concepción",
+        title: "Desarticulan red de tráfico de drogas entre Santiago y Punta Arenas",
+        description: "OS7 de Carabineros y la Fiscalía de Magallanes desmantelaron una organización que trasladaba hachís y ketamina en vuelos comerciales usando mujeres jóvenes como transportistas. Se incautaron 399 cartuchos de resina de hachís y 59,9 g de ketamina.",
+        category: "narcotics",
+        location: "Punta Arenas",
         region: "concepcion",
-        time: "6 horas atrás",
-        icon: "fas fa-fake-id",
-        image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=250&fit=crop"
+        time: "25 mayo 2026",
+        icon: "fas fa-plane",
+        image: "https://images.unsplash.com/photo-1436491865332-7a61a109db05?w=400&h=250&fit=crop"
     },
     {
         id: 4,
-        title: "Violento enfrentamiento en La Florida termina con 2 arrestos",
-        description: "Carabineros intervino en una reyerta callejera que involucró a más de 20 personas. Dos individuos fueron arrestados por portar armas blancas y resistencia a la autoridad.",
-        category: "violence",
-        location: "La Florida",
+        title: "Incautan $2 mil millones en droga de ruta Bolivia-Santiago: caen 4 extranjeros",
+        description: "La Brigada Antinarcóticos de la PDI desbarató una organización que ingresaba droga desde Bolivia por pasos no habilitados hasta Calama, para luego trasladarla oculta en camiones de alto tonelaje al sector oriente de Santiago. 411 kilos de marihuana incautados.",
+        category: "narcotics",
+        location: "Los Vilos - Santiago",
         region: "metropolitana",
-        time: "8 horas atrás",
-        icon: "fas fa-fist-raised",
-        image: "https://images.unsplash.com/photo-1593696140826-c58b021acf8b?w=400&h=250&fit=crop"
+        time: "28 mayo 2026",
+        icon: "fas fa-truck",
+        image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=400&h=250&fit=crop"
     },
     {
         id: 5,
-        title: "Accidente múltiple en Ruta 5 causa congestión masiva",
-        description: "Un choque en cadena involucrando a 6 vehículos bloqueó la carretera Panamericana durante varias horas. No hubo víctimas fatales pero varios heridos fueron trasladados a hospitales.",
-        category: "traffic",
-        location: "Ruta 5",
+        title: "Operativo conjunto en 9 comunas: más de 450 personas detenidas",
+        description: "Carabineros y la PDI realizaron un operativo masivo de fiscalización en nueve comunas de la Región Metropolitana. Se detuvo a más de 450 personas, se incautaron armas y drogas, y se verificaron órdenes de aprehensión pendientes.",
+        category: "robbery",
+        location: "Región Metropolitana",
         region: "metropolitana",
-        time: "10 horas atrás",
-        icon: "fas fa-car-crash",
-        image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=400&h=250&fit=crop"
+        time: "27 mayo 2026",
+        icon: "fas fa-handcuffs",
+        image: "https://images.unsplash.com/photo-1589578228447-e1a4e481c6c8?w=400&h=250&fit=crop"
     },
     {
         id: 6,
-        title: "Banda de 'lanzas' es capturada en Viña del Mar",
-        description: "PDI detuvo a una organización dedicada a robos en viviendas y vehículos en la zona costera. Se recuperaron objetos valuables por más de 50 millones de pesos.",
-        category: "robbery",
-        location: "Viña del Mar",
+        title: "45 toneladas de droga decomisadas en lo que va de 2026 en Chile",
+        description: "Las autoridades chilenas han decomisado alrededor de 45 toneladas de droga en lo que va del año 2026, según un balance oficial. Las incautaciones incluyen cocaína, marihuana, pasta base y drogas sintéticas provenientes de rutas internacionales.",
+        category: "narcotics",
+        location: "Todo Chile",
         region: "valparaiso",
-        time: "12 horas atrás",
-        icon: "fas fa-house-user",
-        image: "https://images.unsplash.com/photo-1583512605856-55a44a59e39f?w=400&h=250&fit=crop"
+        time: "26 mayo 2026",
+        icon: "fas fa-balance-scale",
+        image: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&h=250&fit=crop"
     }
 ];
 
-// Sample news data for World
+// Noticias reales del Mundo - Mayo 2026
 const worldNewsData = [
     {
         id: 7,
-        title: "FBI desmantela red de ciberdelitos en Nueva York",
-        description: "Operación internacional contra hackers que robaban información bancaria de miles de clientes. Se realizaron arrestos en 5 países diferentes.",
+        title: "Operación FRONTIER+ III: 3.018 arrestados en mega redada internacional contra estafas",
+        description: "Operación de dos meses con 3.200 agentes de 10 países resultó en la detención de 3.018 personas vinculadas a estafas por US$752 millones. Se congelaron 102.000 cuentas bancarias y se incautaron US$161 millones en fondos ilícitos.",
         category: "fraud",
-        location: "Nueva York, EE.UU.",
-        region: "america",
-        time: "3 horas atrás",
+        location: "Singapur",
+        region: "asia",
+        time: "21 mayo 2026",
         icon: "fas fa-laptop-code",
-        image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=250&fit=crop"
+        image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&h=250&fit=crop"
     },
     {
         id: 8,
-        title: "Operación antidrogas en Colombia incauta 2 toneladas de cocaína",
-        description: "Las autoridades colombianas realizaron el mayor decomiso de drogas del año en un operativo en el puerto de Buenaventura. La droga estaba destinada a Europa.",
+        title: "España intercepta barco con 30 toneladas de cocaína vinculada a la Mocro Maffia",
+        description: "La policía española interceptó un buque de carga frente a la costa del Sahara con 30 toneladas de cocaína, la mayor incautación marítima en Europa. La droga estaría vinculada a la organización criminal holandesa Mocro Maffia.",
         category: "narcotics",
-        location: "Buenaventura, Colombia",
-        region: "america",
-        time: "5 horas atrás",
-        icon: "fas fa-cannabis",
-        image: "https://images.unsplash.com/photo-1583302901545-9838371ce11b?w=400&h=250&fit=crop"
+        location: "Costa del Sahara, España",
+        region: "europa",
+        time: "11 mayo 2026",
+        icon: "fas fa-ship",
+        image: "https://images.unsplash.com/photo-1511578194003-00c80e42dc9b?w=400&h=250&fit=crop"
     },
     {
         id: 9,
-        title: "Policía europea arresta a 15 miembros de mafia italiana",
-        description: "Operación coordinada entre Italia, Alemania y España contra la 'Ndrangheta. Los arrestados están acusados de extorsión, lavado de dinero y asesinato.",
-        category: "violence",
-        location: "Roma, Italia",
+        title: "Italia incauta millones en bienes del mafioso Matteo Messina Denaro",
+        description: "La policía italiana decomisó villas de lujo, vehículos y dinero en efectivo vinculados al fallecido capo de la Cosa Nostra, Matteo Messina Denaro, quien fue capturado en 2023 tras décadas prófugo y murió posteriormente en prisión.",
+        category: "fraud",
+        location: "Sicilia, Italia",
         region: "europa",
-        time: "7 horas atrás",
-        icon: "fas fa-user-secret",
-        image: "https://images.unsplash.com/photo-1593696140826-c58b021acf8b?w=400&h=250&fit=crop"
+        time: "28 mayo 2026",
+        icon: "fas fa-landmark",
+        image: "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=400&h=250&fit=crop"
     },
     {
         id: 10,
-        title: "Red de tráfico humano desmantelada en Tailandia",
-        description: "Las autoridades tailandesas rescataron a más de 100 víctimas de trata de personas procedentes de varios países asiáticos. Se detuvo a 12 traficantes.",
-        category: "violence",
-        location: "Bangkok, Tailandia",
-        region: "asia",
-        time: "9 horas atrás",
-        icon: "fas fa-users-slash",
-        image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=250&fit=crop"
+        title: "INTERPOL Operación Orca XI: 3.300 armas y 56 toneladas de droga incautadas en las Américas",
+        description: "Operación coordinada por INTERPOL en 20 países de América Central, Sudamérica y el Caribe resultó en 8.701 arrestos, la incautación de 3.308 armas de fuego, 56 toneladas de drogas y 200.000 municiones.",
+        category: "narcotics",
+        location: "El Salvador",
+        region: "america",
+        time: "26 mayo 2026",
+        icon: "fas fa-globe-americas",
+        image: "https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?w=400&h=250&fit=crop"
     },
     {
         id: 11,
-        title: "Robo a museo en París: obras de arte valuadas en millones",
-        description: "Ladrones profesionales se llevaron tres pinturas impresionistas del Museo d'Orsay. La policía francesa ha lanzado una alerta internacional.",
-        category: "robbery",
-        location: "París, Francia",
+        title: "INTERPOL Pangea XVIII: incautan US$15,5 millones en fármacos ilícitos en 90 países",
+        description: "Operación coordinada por INTERPOL en 90 países incautó 6,42 millones de dosis de medicamentos falsificados, resultó en 269 arrestos, desmanteló 66 grupos criminales y cerró 5.700 sitios web ilegales de venta de fármacos.",
+        category: "fraud",
+        location: "Global (90 países)",
         region: "europa",
-        time: "11 horas atrás",
-        icon: "fas fa-palette",
-        image: "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=400&h=250&fit=crop"
+        time: "7 mayo 2026",
+        icon: "fas fa-pills",
+        image: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=400&h=250&fit=crop"
     },
     {
         id: 12,
-        title: "Operación contra corrupción en México detiene a gobernador",
-        description: "El gobernador de un estado mexicano fue arrestado por recibir sobornos de cárteles de la droga a cambio de protección policial.",
-        category: "fraud",
-        location: "Ciudad de México, México",
-        region: "america",
-        time: "13 horas atrás",
-        icon: "fas fa-hand-holding-usd",
-        image: "https://images.unsplash.com/photo-1583512605856-55a44a59e39f?w=400&h=250&fit=crop"
+        title: "India: incautan 115 kg de cocaína valorados en US$137 millones en puerto de Mundra",
+        description: "La Policía Antiterrorista de Gujarat y la Guardia Costera india interceptaron un buque procedente de Brasil con 115 kg de cocaína. Tres ciudadanos tanzanos fueron detenidos tras intentar arrojar la droga al mar al divisar a las autoridades.",
+        category: "narcotics",
+        location: "Gujarat, India",
+        region: "asia",
+        time: "27 mayo 2026",
+        icon: "fas fa-anchor",
+        image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=250&fit=crop"
     }
 ];
 
